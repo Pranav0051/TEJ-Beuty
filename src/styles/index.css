@@ -1,0 +1,41 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+/* Custom slider styles */
+.slick-dots li button:before {
+  color: #FF4F8B !important;
+  opacity: 0.3;
+}
+
+.slick-dots li.slick-active button:before {
+  opacity: 1;
+  color: #FF4F8B !important;
+}
+
+.slick-dots li {
+  margin: 0 4px;
+}
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FCE4EC;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(to bottom, #FF4F8B, #FF6B9D);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(to bottom, #FF6B9D, #FF4F8B);
+}
